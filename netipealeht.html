@@ -9,10 +9,10 @@
 <body>
 
   <header class="pais">
-    <a href="https://ibb.co/DSFb475"><img src="https://i.ibb.co/3Lbs10B/side.jpg" alt="side" height="80" width="150" border="0"></a>
+    <a href="netipealeht.html"><img src="Pildid/side.jpeg" alt="side" height="80" width="150"></a>
     <form id="otsingu-vorm" class="otsing" action="https://www.privacywall.org/search/secure/" method="get" target="_blank">
       <label for="otsingumootor" class="otsing-silt">Otsingumootor:</label>
-      <select id="otsingumootor" name="engine">
+      <select id="otsingumootor">
         <option value="privacywall" selected>PrivacyWall</option>
         <option value="google">Google</option>
         <option value="duckduckgo">DuckDuckGo</option>
@@ -41,46 +41,24 @@
           <p>Tartu Ülikooli avaleht, kus on uudised, vajalikud kiirlingid, õppimisvõimalused ja ürituste loend.</p>
         </td>
         <td>
-          <h2><a href="">Kategooria 4</a></h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam, ...</p>
+          <h2><a href="https://tahvel.edu.ee/">Tahvel</a></h2>
+          <p>Õppeinfosüsteem õppetöö haldamiseks, tunniplaanide ja tulemuste vaatamiseks.</p>
         </td>
       </tr>
       <tr>
         <td>
-          <h2><a href="">Vaheleht 1</a></h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam, ...</p>
+          <h2><a href="vaheleht1.html">Tudengi stressi maandamiseks</a></h2>
+          <p>Kiired brauserimängud ja lühikesed lõõgastavad pausid loengute või õppimise vahele.</p>
         </td>
         <td>
-          <h2><a href="">Vaheleht 2</a></h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam, ...</p>
+          <h2><a href="vaheleht2.html">Armsad kassipildid ja -videod</a></h2>
+          <p>Valik armsaid ja naljakaid kassipilte ning -videoid kiireks tuju tõstmiseks.</p>
         </td>
       </tr>
     </table>
   </main>
 
-  <script>
-    (function () {
-      const vorm = document.getElementById("otsingu-vorm");
-      const valik = document.getElementById("otsingumootor");
-      const sisend = document.getElementById("otsingu-sisend");
-
-      const mootorid = {
-        privacywall: { url: "https://www.privacywall.org/search/secure/", parameeter: "q" },
-        google: { url: "https://www.google.com/search", parameeter: "q" },
-        duckduckgo: { url: "https://duckduckgo.com/", parameeter: "q" },
-        ecosia: { url: "https://www.ecosia.org/search", parameeter: "q" }
-      };
-
-      function uuendaMootor() {
-        const valitud = mootorid[valik.value] || mootorid.privacywall;
-        vorm.action = valitud.url;
-        sisend.name = valitud.parameeter;
-      }
-
-      valik.addEventListener("change", uuendaMootor);
-      uuendaMootor();
-    })();
-  </script>
+  <script src="script.js"></script>
 
 </body>
 </html>
