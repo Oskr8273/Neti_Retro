@@ -1,11 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="et">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vaheleht 1</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaheleht 1 – Tudengi stressi maandamiseks</title>
+  <link type="text/css" rel="stylesheet" href="kujundus.css">
 </head>
 <body>
-    Siin on vaheleht 1 sisu. Siia tuleb lisada rohkem sisu ja kujundust vastavalt vajadusele.
+
+  <header class="pais">
+    <a href="netipealeht.html"><img src="Pildid/side.jpeg" alt="side" height="80" width="150"></a>
+    <form id="otsingu-vorm" class="otsing" action="https://www.privacywall.org/search/secure/" method="get" target="_blank">
+      <label for="otsingumootor" class="otsing-silt">Otsingumootor:</label>
+      <select id="otsingumootor">
+        <option value="privacywall" selected>PrivacyWall</option>
+        <option value="google">Google</option>
+        <option value="duckduckgo">DuckDuckGo</option>
+        <option value="ecosia">Ecosia</option>
+      </select>
+      <input type="text" id="otsingu-sisend" name="q" class="otsing-sisend" placeholder="Sisesta otsing" autofocus>
+      <button type="submit">Otsi</button>
+    </form>
+  </header>
+
+  <main class="sisu">
+    <p><a href="netipealeht.html">&larr; Tagasi pealehele</a> | <a href="vaheleht2.html">Vaheleht 2: Kassipildid ja -videod &rarr;</a></p>
+    <h1>Tudengi stressi maandamiseks</h1>
+
+    <table class="kategooriad">
+      <tr>
+        <td>
+          <h2><a href="https://tetris.com/play-tetris" target="_blank" rel="noopener noreferrer">Tetris</a></h2>
+          <p>Klassikaline klotside ladumine lühikeseks mõttepausiks ja keskendumise taastamiseks.</p>
+        </td>
+        <td>
+          <h2><a href="https://play2048.co/" target="_blank" rel="noopener noreferrer">2048</a></h2>
+          <p>Rahulik ja sõltuvust tekitav numbrimäng loengute või ülesannete vahele.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <h2><a href="https://www.y8.com/" target="_blank" rel="noopener noreferrer">Y8 Games</a></h2>
+          <p>Suur veebimängude kogumik, kust leiab kiireid brauseri- ja Flash-stiilis mänge.</p>
+        </td>
+        <td>
+          <h2><a href="https://www.miniclip.com/" target="_blank" rel="noopener noreferrer">Miniclip</a></h2>
+          <p>Tuntud mängukeskkond kiireks ajaviiteks ja pingete maandamiseks.</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <h2><a href="https://pointerpointer.com/" target="_blank" rel="noopener noreferrer">Pointer Pointer</a></h2>
+          <p>Lõbus veebileht, mis leiab alati pildi, kus keegi osutab täpselt sinu hiirekursori suunas.</p>
+        </td>
+        <td>
+          <h2><a href="https://neal.fun/" target="_blank" rel="noopener noreferrer">Neal.fun</a></h2>
+          <p>Loovad ja interaktiivsed väikemängud ning eksperimendid aju puhkamiseks.</p>
+        </td>
+      </tr>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+
 </body>
 </html>

@@ -9,10 +9,17 @@
 <body>
 
   <header class="pais">
-    <a href="https://ibb.co/DSFb475"><img src="https://i.ibb.co/3Lbs10B/side.jpg" alt="side" height="80px" width="150px" border="0" ></a>
-    <form class="otsing" action="https://www.privacywall.org/search/secure/" method="get">
-      <label class="otsing-silt">PrivacyWall</label>
-      <input type="text" name="q" class="otsing-sisend" placeholder="Sisesta otsing" autofocus>
+    <a href="netipealeht.html"><img src="Pildid/side.jpeg" alt="side" height="80" width="150"></a>
+    <form id="otsingu-vorm" class="otsing" action="https://www.privacywall.org/search/secure/" method="get" target="_blank">
+      <label for="otsingumootor" class="otsing-silt">Otsingumootor:</label>
+      <select id="otsingumootor">
+        <option value="privacywall" selected>PrivacyWall</option>
+        <option value="google">Google</option>
+        <option value="duckduckgo">DuckDuckGo</option>
+        <option value="ecosia">Ecosia</option>
+      </select>
+      <input type="text" id="otsingu-sisend" name="q" class="otsing-sisend" placeholder="Sisesta otsing" autofocus>
+      <button type="submit">Otsi</button>
     </form>
   </header>
 
@@ -34,22 +41,24 @@
           <p>Tartu Ülikooli avaleht, kus on uudised, vajalikud kiirlingid, õppimisvõimalused ja ürituste loend.</p>
         </td>
         <td>
-          <h2><a href="">Kategooria 4</a></h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam, ...</p>
+          <h2><a href="https://tahvel.edu.ee/">Tahvel</a></h2>
+          <p>Õppeinfosüsteem õppetöö haldamiseks, tunniplaanide ja tulemuste vaatamiseks.</p>
         </td>
       </tr>
       <tr>
         <td>
-          <h2><a href="">Vaheleht 1</a></h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam, ...</p>
+          <h2><a href="vaheleht1.html">Tudengi stressi maandamiseks</a></h2>
+          <p>Kiired brauserimängud ja lühikesed lõõgastavad pausid loengute või õppimise vahele.</p>
         </td>
         <td>
-          <h2><a href="">Vaheleht 2</a></h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, ut enim ad minim veniam, ...</p>
+          <h2><a href="vaheleht2.html">Armsad kassipildid ja -videod</a></h2>
+          <p>Valik armsaid ja naljakaid kassipilte ning -videoid kiireks tuju tõstmiseks.</p>
         </td>
       </tr>
     </table>
   </main>
+
+  <script src="script.js"></script>
 
 </body>
 </html>
